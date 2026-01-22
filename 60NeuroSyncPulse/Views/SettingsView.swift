@@ -445,13 +445,13 @@ struct CustomTextFieldStyle: TextFieldStyle {
 // MARK: - Settings Actions
 
 private func openPrivacyPolicy() {
-    if let url = URL(string: "https://example.com/privacy-policy") {
+    if let url = URL(string: "https://www.termsfeed.com/live/d9446d1e-7a04-4ed3-93da-4c37a283b5b9") {
         UIApplication.shared.open(url)
     }
 }
 
 private func openTerms() {
-    if let url = URL(string: "https://example.com/terms") {
+    if let url = URL(string: "https://www.termsfeed.com/live/30120749-6b97-4b30-aa8c-5ea1fc73c30a") {
         UIApplication.shared.open(url)
     }
 }

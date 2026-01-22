@@ -3,29 +3,79 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 70;
+	objectVersion = 60;
 	objects = {
+
+/* Begin PBXBuildFile section */
+		7402936B2F22AF4A0027E363 /* Color+Brand.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293432F22AF4A0027E363 /* Color+Brand.swift */; };
+		7402936C2F22AF4A0027E363 /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293452F22AF4A0027E363 /* Achievement.swift */; };
+		7402936D2F22AF4A0027E363 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293462F22AF4A0027E363 /* AppSettings.swift */; };
+		7402936E2F22AF4A0027E363 /* PhysioState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293472F22AF4A0027E363 /* PhysioState.swift */; };
+		7402936F2F22AF4A0027E363 /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293482F22AF4A0027E363 /* Session.swift */; };
+		740293702F22AF4A0027E363 /* TrainingProgram.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293492F22AF4A0027E363 /* TrainingProgram.swift */; };
+		740293712F22AF4A0027E363 /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7402934B2F22AF4A0027E363 /* SessionStore.swift */; };
+		740293722F22AF4A0027E363 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7402934C2F22AF4A0027E363 /* SettingsStore.swift */; };
+		740293732F22AF4A0027E363 /* SyncEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7402934D2F22AF4A0027E363 /* SyncEngine.swift */; };
+		740293742F22AF4A0027E363 /* StateSelectViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7402934F2F22AF4A0027E363 /* StateSelectViewModel.swift */; };
+		740293752F22AF4A0027E363 /* CheckLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293512F22AF4A0027E363 /* CheckLink.swift */; };
+		740293762F22AF4A0027E363 /* InternetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293522F22AF4A0027E363 /* InternetViewController.swift */; };
+		740293772F22AF4A0027E363 /* LoaderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293532F22AF4A0027E363 /* LoaderViewController.swift */; };
+		740293782F22AF4A0027E363 /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293552F22AF4A0027E363 /* AchievementsView.swift */; };
+		740293792F22AF4A0027E363 /* AdvancedStatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293562F22AF4A0027E363 /* AdvancedStatsView.swift */; };
+		7402937A2F22AF4A0027E363 /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293572F22AF4A0027E363 /* ExportView.swift */; };
+		7402937B2F22AF4A0027E363 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293582F22AF4A0027E363 /* OnboardingView.swift */; };
+		7402937C2F22AF4A0027E363 /* ProgramsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293592F22AF4A0027E363 /* ProgramsView.swift */; };
+		7402937D2F22AF4A0027E363 /* ProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7402935A2F22AF4A0027E363 /* ProgressView.swift */; };
+		7402937E2F22AF4A0027E363 /* SessionAnalysisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7402935B2F22AF4A0027E363 /* SessionAnalysisView.swift */; };
+		7402937F2F22AF4A0027E363 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7402935C2F22AF4A0027E363 /* SettingsView.swift */; };
+		740293802F22AF4A0027E363 /* StateSelectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7402935D2F22AF4A0027E363 /* StateSelectView.swift */; };
+		740293812F22AF4A0027E363 /* SyncSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7402935E2F22AF4A0027E363 /* SyncSessionView.swift */; };
+		740293822F22AF4A0027E363 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293602F22AF4A0027E363 /* AppDelegate.swift */; };
+		740293832F22AF4A0027E363 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293622F22AF4A0027E363 /* ContentView.swift */; };
+		740293842F22AF4A0027E363 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293682F22AF4A0027E363 /* SceneDelegate.swift */; };
+		740293852F22AF4A0027E363 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740293692F22AF4A0027E363 /* ViewController.swift */; };
+		740293862F22AF4A0027E363 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 740293612F22AF4A0027E363 /* Assets.xcassets */; };
+		740293882F22AF4A0027E363 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 740293652F22AF4A0027E363 /* LaunchScreen.storyboard */; };
+		740293892F22AF4A0027E363 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 740293672F22AF4A0027E363 /* Main.storyboard */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		2A3A5081D997E089C05FF035 /* Pods-60NeuroSyncPulse.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-60NeuroSyncPulse.debug.xcconfig"; path = "Target Support Files/Pods-60NeuroSyncPulse/Pods-60NeuroSyncPulse.debug.xcconfig"; sourceTree = "<group>"; };
 		3DC41D7768F44992C0BD644A /* Pods_60NeuroSyncPulse.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_60NeuroSyncPulse.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		740293432F22AF4A0027E363 /* Color+Brand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Brand.swift"; sourceTree = "<group>"; };
+		740293452F22AF4A0027E363 /* Achievement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Achievement.swift; sourceTree = "<group>"; };
+		740293462F22AF4A0027E363 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		740293472F22AF4A0027E363 /* PhysioState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhysioState.swift; sourceTree = "<group>"; };
+		740293482F22AF4A0027E363 /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
+		740293492F22AF4A0027E363 /* TrainingProgram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingProgram.swift; sourceTree = "<group>"; };
+		7402934B2F22AF4A0027E363 /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
+		7402934C2F22AF4A0027E363 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		7402934D2F22AF4A0027E363 /* SyncEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncEngine.swift; sourceTree = "<group>"; };
+		7402934F2F22AF4A0027E363 /* StateSelectViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StateSelectViewModel.swift; sourceTree = "<group>"; };
+		740293512F22AF4A0027E363 /* CheckLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckLink.swift; sourceTree = "<group>"; };
+		740293522F22AF4A0027E363 /* InternetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternetViewController.swift; sourceTree = "<group>"; };
+		740293532F22AF4A0027E363 /* LoaderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoaderViewController.swift; sourceTree = "<group>"; };
+		740293552F22AF4A0027E363 /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
+		740293562F22AF4A0027E363 /* AdvancedStatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdvancedStatsView.swift; sourceTree = "<group>"; };
+		740293572F22AF4A0027E363 /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
+		740293582F22AF4A0027E363 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		740293592F22AF4A0027E363 /* ProgramsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramsView.swift; sourceTree = "<group>"; };
+		7402935A2F22AF4A0027E363 /* ProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressView.swift; sourceTree = "<group>"; };
+		7402935B2F22AF4A0027E363 /* SessionAnalysisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionAnalysisView.swift; sourceTree = "<group>"; };
+		7402935C2F22AF4A0027E363 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		7402935D2F22AF4A0027E363 /* StateSelectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StateSelectView.swift; sourceTree = "<group>"; };
+		7402935E2F22AF4A0027E363 /* SyncSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncSessionView.swift; sourceTree = "<group>"; };
+		740293602F22AF4A0027E363 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		740293612F22AF4A0027E363 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		740293622F22AF4A0027E363 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		740293632F22AF4A0027E363 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		740293642F22AF4A0027E363 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		740293662F22AF4A0027E363 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		740293682F22AF4A0027E363 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		740293692F22AF4A0027E363 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		74BA270B2F20E271005A2C34 /* 60NeuroSyncPulse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 60NeuroSyncPulse.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8DC3F8A514E90C10D27F5C87 /* Pods-60NeuroSyncPulse.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-60NeuroSyncPulse.release.xcconfig"; path = "Target Support Files/Pods-60NeuroSyncPulse/Pods-60NeuroSyncPulse.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		74BA27452F20E2A5005A2C34 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 74BA270A2F20E271005A2C34 /* 60NeuroSyncPulse */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		74BA273D2F20E2A5005A2C34 /* 60NeuroSyncPulse */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (74BA27452F20E2A5005A2C34 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = 60NeuroSyncPulse; sourceTree = "<group>"; };
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		74BA27082F20E271005A2C34 /* Frameworks */ = {
@@ -55,10 +105,104 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
+		740293422F22AF4A0027E363 /* App */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		740293442F22AF4A0027E363 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				740293432F22AF4A0027E363 /* Color+Brand.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		7402934A2F22AF4A0027E363 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				740293452F22AF4A0027E363 /* Achievement.swift */,
+				740293462F22AF4A0027E363 /* AppSettings.swift */,
+				740293472F22AF4A0027E363 /* PhysioState.swift */,
+				740293482F22AF4A0027E363 /* Session.swift */,
+				740293492F22AF4A0027E363 /* TrainingProgram.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7402934E2F22AF4A0027E363 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				7402934B2F22AF4A0027E363 /* SessionStore.swift */,
+				7402934C2F22AF4A0027E363 /* SettingsStore.swift */,
+				7402934D2F22AF4A0027E363 /* SyncEngine.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		740293502F22AF4A0027E363 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				7402934F2F22AF4A0027E363 /* StateSelectViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		740293542F22AF4A0027E363 /* LoadingView */ = {
+			isa = PBXGroup;
+			children = (
+				740293512F22AF4A0027E363 /* CheckLink.swift */,
+				740293522F22AF4A0027E363 /* InternetViewController.swift */,
+				740293532F22AF4A0027E363 /* LoaderViewController.swift */,
+			);
+			path = LoadingView;
+			sourceTree = "<group>";
+		};
+		7402935F2F22AF4A0027E363 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				740293542F22AF4A0027E363 /* LoadingView */,
+				740293552F22AF4A0027E363 /* AchievementsView.swift */,
+				740293562F22AF4A0027E363 /* AdvancedStatsView.swift */,
+				740293572F22AF4A0027E363 /* ExportView.swift */,
+				740293582F22AF4A0027E363 /* OnboardingView.swift */,
+				740293592F22AF4A0027E363 /* ProgramsView.swift */,
+				7402935A2F22AF4A0027E363 /* ProgressView.swift */,
+				7402935B2F22AF4A0027E363 /* SessionAnalysisView.swift */,
+				7402935C2F22AF4A0027E363 /* SettingsView.swift */,
+				7402935D2F22AF4A0027E363 /* StateSelectView.swift */,
+				7402935E2F22AF4A0027E363 /* SyncSessionView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7402936A2F22AF4A0027E363 /* 60NeuroSyncPulse */ = {
+			isa = PBXGroup;
+			children = (
+				740293422F22AF4A0027E363 /* App */,
+				740293442F22AF4A0027E363 /* Extensions */,
+				7402934A2F22AF4A0027E363 /* Models */,
+				7402934E2F22AF4A0027E363 /* Services */,
+				740293502F22AF4A0027E363 /* ViewModels */,
+				7402935F2F22AF4A0027E363 /* Views */,
+				740293602F22AF4A0027E363 /* AppDelegate.swift */,
+				740293612F22AF4A0027E363 /* Assets.xcassets */,
+				740293622F22AF4A0027E363 /* ContentView.swift */,
+				740293632F22AF4A0027E363 /* Info.plist */,
+				740293652F22AF4A0027E363 /* LaunchScreen.storyboard */,
+				740293672F22AF4A0027E363 /* Main.storyboard */,
+				740293682F22AF4A0027E363 /* SceneDelegate.swift */,
+				740293692F22AF4A0027E363 /* ViewController.swift */,
+			);
+			path = 60NeuroSyncPulse;
+			sourceTree = "<group>";
+		};
 		74BA27022F20E271005A2C34 = {
 			isa = PBXGroup;
 			children = (
-				74BA273D2F20E2A5005A2C34 /* 60NeuroSyncPulse */,
+				7402936A2F22AF4A0027E363 /* 60NeuroSyncPulse */,
 				74BA270C2F20E271005A2C34 /* Products */,
 				3FA0536A4826A07AABE16065 /* Pods */,
 				5E1C953882758D3EC03A7EF7 /* Frameworks */,
@@ -88,9 +232,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				74BA273D2F20E2A5005A2C34 /* 60NeuroSyncPulse */,
 			);
 			name = 60NeuroSyncPulse;
 			productName = 60NeuroSyncPulse;
@@ -135,6 +276,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				740293862F22AF4A0027E363 /* Assets.xcassets in Resources */,
+				740293882F22AF4A0027E363 /* LaunchScreen.storyboard in Resources */,
+				740293892F22AF4A0027E363 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -170,10 +314,56 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7402936B2F22AF4A0027E363 /* Color+Brand.swift in Sources */,
+				7402936C2F22AF4A0027E363 /* Achievement.swift in Sources */,
+				7402936D2F22AF4A0027E363 /* AppSettings.swift in Sources */,
+				7402936E2F22AF4A0027E363 /* PhysioState.swift in Sources */,
+				7402936F2F22AF4A0027E363 /* Session.swift in Sources */,
+				740293702F22AF4A0027E363 /* TrainingProgram.swift in Sources */,
+				740293712F22AF4A0027E363 /* SessionStore.swift in Sources */,
+				740293722F22AF4A0027E363 /* SettingsStore.swift in Sources */,
+				740293732F22AF4A0027E363 /* SyncEngine.swift in Sources */,
+				740293742F22AF4A0027E363 /* StateSelectViewModel.swift in Sources */,
+				740293752F22AF4A0027E363 /* CheckLink.swift in Sources */,
+				740293762F22AF4A0027E363 /* InternetViewController.swift in Sources */,
+				740293772F22AF4A0027E363 /* LoaderViewController.swift in Sources */,
+				740293782F22AF4A0027E363 /* AchievementsView.swift in Sources */,
+				740293792F22AF4A0027E363 /* AdvancedStatsView.swift in Sources */,
+				7402937A2F22AF4A0027E363 /* ExportView.swift in Sources */,
+				7402937B2F22AF4A0027E363 /* OnboardingView.swift in Sources */,
+				7402937C2F22AF4A0027E363 /* ProgramsView.swift in Sources */,
+				7402937D2F22AF4A0027E363 /* ProgressView.swift in Sources */,
+				7402937E2F22AF4A0027E363 /* SessionAnalysisView.swift in Sources */,
+				7402937F2F22AF4A0027E363 /* SettingsView.swift in Sources */,
+				740293802F22AF4A0027E363 /* StateSelectView.swift in Sources */,
+				740293812F22AF4A0027E363 /* SyncSessionView.swift in Sources */,
+				740293822F22AF4A0027E363 /* AppDelegate.swift in Sources */,
+				740293832F22AF4A0027E363 /* ContentView.swift in Sources */,
+				740293842F22AF4A0027E363 /* SceneDelegate.swift in Sources */,
+				740293852F22AF4A0027E363 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		740293652F22AF4A0027E363 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				740293642F22AF4A0027E363 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		740293672F22AF4A0027E363 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				740293662F22AF4A0027E363 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		74BA271F2F20E272005A2C34 /* Debug */ = {
@@ -186,6 +376,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 60NeuroSyncPulse/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "ONEuro SyncPulse";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -197,7 +388,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-0NeuroSyncPulse";
+				PRODUCT_BUNDLE_IDENTIFIER = com.anh.n0r8s7nc;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -223,6 +414,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 60NeuroSyncPulse/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "ONEuro SyncPulse";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -234,7 +426,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-0NeuroSyncPulse";
+				PRODUCT_BUNDLE_IDENTIFIER = com.anh.n0r8s7nc;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
